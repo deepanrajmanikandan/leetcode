@@ -39,6 +39,7 @@ AI & Data Science student passionate about programming and problem-solving.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/deepanrajmanikandan/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0896-monotonic-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/0896-monotonic-array) |
+| [1470-shuffle-the-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/deepanrajmanikandan/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/deepanrajmanikandan/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
