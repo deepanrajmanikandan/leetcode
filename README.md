@@ -44,6 +44,7 @@ AI & Data Science student passionate about programming and problem-solving.
 | [1512-number-of-good-pairs](https://github.com/deepanrajmanikandan/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/deepanrajmanikandan/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [3925-concatenate-array-with-reverse](https://github.com/deepanrajmanikandan/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -77,6 +78,7 @@ AI & Data Science student passionate about programming and problem-solving.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/deepanrajmanikandan/leetcode/tree/master/0258-add-digits) |
+| [3925-concatenate-array-with-reverse](https://github.com/deepanrajmanikandan/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
