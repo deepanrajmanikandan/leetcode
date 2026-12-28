@@ -36,6 +36,7 @@ AI & Data Science student passionate about programming and problem-solving.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/deepanrajmanikandan/leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/deepanrajmanikandan/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0896-monotonic-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/0896-monotonic-array) |
 | [1512-number-of-good-pairs](https://github.com/deepanrajmanikandan/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -94,4 +95,8 @@ AI & Data Science student passionate about programming and problem-solving.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/deepanrajmanikandan/leetcode/tree/master/0509-fibonacci-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
