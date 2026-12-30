@@ -27,6 +27,7 @@ AI & Data Science student passionate about programming and problem-solving.
 | [2651-calculate-delayed-arrival-time](https://github.com/deepanrajmanikandan/leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/deepanrajmanikandan/leetcode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/deepanrajmanikandan/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/deepanrajmanikandan/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3783-mirror-distance-of-an-integer](https://github.com/deepanrajmanikandan/leetcode/tree/master/3783-mirror-distance-of-an-integer) |
 ## Database
 |  |
@@ -44,6 +45,7 @@ AI & Data Science student passionate about programming and problem-solving.
 | [1512-number-of-good-pairs](https://github.com/deepanrajmanikandan/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/deepanrajmanikandan/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/deepanrajmanikandan/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/deepanrajmanikandan/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3925-concatenate-array-with-reverse](https://github.com/deepanrajmanikandan/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
